@@ -1,14 +1,14 @@
 <!DOCTYPE html>
 <!-- © 2026 @earthtokennzy -->
-<html lang="ar" dir="rtl">
+<html lang="en" dir="ltr">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>سما عبدالله</title>
+<title>Abdullah's Sky ✨</title>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌙</text></svg>">
-<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa&family=Noto+Naskh+Arabic&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Quicksand:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{--cream:#f1f4fc;--gold:#e6bf76;--ink:#0a1328;--font:Helvetica,"Geeza Pro","Noto Naskh Arabic",sans-serif}
+:root{--cream:#f1f4fc;--gold:#e6bf76;--ink:#0a1328;--font:Quicksand,Helvetica,sans-serif}
 *{box-sizing:border-box;margin:0;padding:0}
 html{background:#05070f}
 body{min-height:100vh;min-height:100dvh;background:linear-gradient(#05070f,#0a1328 35%,#11244a 68%,#1d4270);color:var(--cream);font-family:var(--font);text-align:center;overflow-x:hidden}
@@ -16,11 +16,9 @@ main{max-width:360px;margin:auto;padding:env(safe-area-inset-top) 12px env(safe-
 [hidden]{display:none!important}
 .screen{animation:fade .7s ease}
 @keyframes fade{from{opacity:0}}
-h1,h2{font-weight:400;font-size:32px;line-height:44px}
-h2{font-size:30px}
 #lock h1{padding-top:28px}
 .moon{font-size:56px;line-height:67px;margin-top:29px}
-input{display:block;width:184px;height:44px;margin:39px auto 0;padding:0 18px;border:2px solid var(--gold);border-radius:99px;background:#fff;color:#111;font:16px var(--font);text-align:right;outline:0}
+input{display:block;width:184px;height:44px;margin:39px auto 0;padding:0 18px;border:2px solid var(--gold);border-radius:99px;background:#fff;color:#111;font:16px var(--font);text-align:center;outline:0}
 input:focus{box-shadow:0 0 0 3px #e6bf7655}
 button{height:44px;min-width:62px;padding:0 20px;border:0;border-radius:99px;background:var(--gold);color:var(--ink);font:15px system-ui,sans-serif;cursor:pointer;transition:transform .15s,filter .15s}
 button:hover{filter:brightness(1.08)}
@@ -48,12 +46,14 @@ svg{display:block;width:320px;max-width:100%;margin:5px auto 0;overflow:visible}
 .answers{display:flex;justify-content:center;gap:10px;margin-top:23px}
 @media(min-width:600px){main{padding-top:32px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
-h1,h2{font-family:"Aref Ruqaa","Noto Naskh Arabic",serif;text-shadow:0 0 18px #e6bf7655}
+h1,h2{font-family:"Great Vibes",cursive;font-weight:400;text-shadow:0 0 18px #e6bf7655}
+h1{font-size:38px;line-height:1.3}
+h2{font-size:33px;line-height:1.3}
 body{display:flex;flex-direction:column}
 main{width:100%;flex:1;position:relative}
 footer{position:relative;padding:14px 0 calc(12px + env(safe-area-inset-bottom));font:13px system-ui,sans-serif;opacity:.7}
 #name{pointer-events:none;filter:drop-shadow(0 0 4px #e6bf76aa)}
-#name path{fill:#fff0cc;fill-opacity:0;stroke:var(--gold);stroke-width:3;stroke-dasharray:1;stroke-dashoffset:1;stroke-opacity:0}
+#name path{fill:#fff0cc;fill-opacity:0;stroke:var(--gold);stroke-width:1;stroke-dasharray:1;stroke-dashoffset:1;stroke-opacity:0}
 .done #name path{stroke-opacity:1;stroke-dashoffset:0;fill-opacity:1;transition:stroke-opacity 0s 1.6s,stroke-dashoffset 2.6s 1.6s ease-in-out,fill-opacity 1.2s 3.6s}
 .star path{transform-box:fill-box;transform-origin:center}
 .star.lit path{animation:pop .5s;filter:drop-shadow(0 0 5px #e6bf76)}
@@ -65,53 +65,113 @@ footer{position:relative;padding:14px 0 calc(12px + env(safe-area-inset-bottom))
 .love{position:fixed;bottom:-30px;pointer-events:none;animation:up 4s ease-in forwards}
 @keyframes up{to{transform:translateY(-110vh);opacity:0}}
 @media(prefers-reduced-motion:reduce){.love,.dust{display:none}}
+#muteBtn{position:fixed;min-width:0;bottom:calc(10px + env(safe-area-inset-bottom));right:12px;z-index:5;background:#ffffff14;border:1px solid var(--gold);width:38px;height:38px;border-radius:50%;font-size:16px;line-height:1;padding:0;backdrop-filter:blur(4px)}
 </style>
 </head>
 <body>
 <main>
   <section id="lock" class="screen">
-    <h1>في سما معمولة<br>لينا احنا الاتنين</h1>
+    <h1>There's a sky made<br>just for us two 🌙✨</h1>
     <div class="moon" aria-hidden="true">🌙</div>
     <form id="form" novalidate>
-      <input id="pass" inputmode="numeric" autocomplete="off" placeholder="الباسورد" aria-label="الباسورد">
-      <button id="open">افتح السما</button>
+      <input id="pass" inputmode="numeric" autocomplete="off" placeholder="password" aria-label="password">
+      <button id="open">Unlock the sky 🔐</button>
     </form>
     <p id="error" role="alert"></p>
   </section>
 
   <section id="sky" class="screen" hidden>
-    <h1>نور نجومنا</h1>
+    <h1>Light up our stars ⭐️</h1>
     <p id="count"></p>
     <svg id="heart" viewBox="0 0 320 290">
       <polygon id="fill"/>
       <path id="line" pathLength="1"/>
-      <g id="name" transform="translate(72.0 86.6) scale(0.1261)" aria-label="عبدالله"><path pathLength="1" fill-rule="evenodd" d="M998,737 976,776 974,784 1028,814 1053,767 1003,737ZM1287,609 1278,609 1267,614 1252,628 1243,644 1243,652 1246,658 1259,669 1259,672 1248,684 1234,709 1230,722 1230,734 1236,743 1250,749 1278,749 1300,744 1323,732 1341,715 1340,712 1336,712 1310,722 1285,727 1262,727 1250,724 1244,718 1243,709 1260,689 1287,667 1301,661 1312,652 1314,643 1312,638 1286,652 1271,651 1260,645 1259,637 1270,629 1276,628 1283,636 1287,636 1292,624 1292,616ZM111,369 115,367 121,371 133,384 134,389 128,390 112,385 109,381ZM81,366 87,361 100,364 104,369 104,379 99,383 86,380 81,375ZM102,337 89,332 80,336 78,342 79,358 74,380 76,388 85,397 54,416 31,435 25,444 22,457 23,467 27,471 36,473 62,471 80,466 94,459 116,438 121,428 120,423 103,439 74,451 58,455 34,455 31,451 99,403 120,408 133,408 140,401 142,381 138,369 120,350ZM1184,278 1049,326 970,359 921,383 884,409 867,432 865,440 983,386 1154,319 1167,304ZM1395,498 1386,497 1278,548 1231,563 1203,562 1175,551 1160,540 1140,520 1120,491 1107,457 1107,449 1112,443 1177,419 1217,410 1269,409 1286,412 1307,420 1313,419 1311,413 1275,389 1249,377 1208,368 1175,371 1156,377 1135,389 1111,411 1093,435 1084,456 1080,474 1081,504 1092,535 1110,564 1121,577 1142,594 1140,598 1118,606 1089,610 1064,605 1051,596 1040,581 1037,571 1040,548 1037,547 1027,556 1000,598 982,613 964,621 941,625 902,621 876,608 861,593 852,580 843,558 825,459 805,394 783,344 766,313 729,258 725,257 722,272 721,312 780,442 806,517 812,552 798,574 767,604 730,635 674,676 624,704 578,719 545,720 523,715 508,702 502,686 502,651 507,629 520,592 517,590 507,601 505,600 506,576 501,550 490,523 439,419 441,415 448,419 458,420 459,415 413,356 410,356 396,402 405,414 409,433 427,477 471,561 480,583 486,609 478,619 458,626 437,626 425,623 403,611 384,591 375,576 364,547 347,462 336,424 322,391 308,367 305,368 301,380 294,418 321,512 327,564 325,579 319,594 311,606 292,623 265,637 238,641 218,638 206,632 189,614 181,596 177,574 177,545 189,449 187,428 182,421 174,423 167,430 154,452 136,514 114,619 105,639 92,653 77,660 62,660 53,657 39,645 29,630 16,584 14,561 15,514 13,511 8,512 1,535 0,585 9,633 16,651 34,678 48,690 63,697 87,698 101,692 113,679 123,656 147,527 163,488 170,482 172,484 172,497 159,572 160,616 171,653 177,664 191,680 214,691 246,693 268,688 292,675 315,653 327,632 336,605 343,571 346,575 354,607 364,630 384,658 401,672 413,678 431,682 456,680 472,672 489,654 485,710 488,732 495,747 509,763 524,772 547,777 565,777 600,769 635,753 671,732 734,686 780,643 804,611 810,596 815,569 832,615 847,640 867,660 886,671 902,676 928,678 960,670 988,650 1018,610 1021,612 1031,641 1041,652 1061,661 1083,661 1148,643 1194,625 1369,546 1386,520ZM339,255 334,256 334,288 329,295 321,299 312,295 306,269 302,266 292,303 277,312 268,311 262,304 261,284 263,274 260,270 253,280 247,302 246,317 253,335 264,342 276,342 292,337 303,325 315,331 328,331 339,325 346,313 348,301 346,271ZM1049,225 1035,218 988,208 959,206 937,209 901,255 902,260 945,259 994,265 1005,271 958,295 914,314 912,318 914,320 928,320 964,315 990,308 1006,300 1035,272 1047,255 1053,240ZM274,133 269,139 263,154 285,180 295,199 300,219 298,250 302,251 306,245 311,224 310,193 306,175 288,142 279,134ZM539,0 526,28 517,55 526,67 544,191 579,391 606,576 612,660 616,663 622,653 627,636 634,596 636,559 633,524 618,411 565,106 568,105 593,131 598,132 600,128 568,52 543,2Z"/></g>
+      <g id="name" aria-label="Abdullah"><path pathLength="1" d="M107.1 153.3C101.2 154 100.4 153.4 100.4 150.9C100.4 149.4 103 128.9 103.7 124.7L103 124.2C102.3 125 101.5 125.9 100.4 125.9C99.2 125.9 93.9 125.1 92.7 125.1C89.5 125.1 87.8 126.3 85.1 128.8C82.9 130.9 81.2 133.3 81.2 136C81.2 137.6 81.4 139 81.8 140.4L85.7 138.1C85.2 136.7 84.6 134.6 84.6 132.9C84.6 130.3 87 128.3 90.4 128.3C91.5 128.3 97.2 129 98.2 129L83.3 148.2C81.4 150.6 79.3 151.8 76.3 151.8C75.9 151.8 74.4 151.7 74 151.6L72 155.3C73.1 155.5 74 155.7 74.9 155.7C77.7 155.7 79.7 154.3 82.1 152.1C82.8 151.4 86.3 147.3 87.7 145.7C89.7 145.7 95.2 145.8 96.9 146C96.5 149.2 96 152.2 95.8 155.1C95.7 155.7 96.3 156.1 97 156.1C97.9 156.1 104 154.6 106.3 154.4ZM97.2 143.8H89L99.3 130.1ZM128 137.8C128 135.3 126.8 133.7 124.9 133.7C123.1 133.7 121.7 134.5 116.4 138.3C116.7 137.1 116.8 136.2 116.9 135.9C118.1 130.1 118.1 130.1 118.3 129.7C118.7 128 119.5 125.9 120.1 124.9C121 123.4 121.9 122.9 123.9 122.9H125.4H126.2L128.4 119.8C127.6 119.7 126.5 119.7 126 119.7C124.1 119.7 123.1 120.2 118.7 123.9C115.1 126.8 115.1 126.8 113.2 135.1L110.2 148.1L108.3 156.2L108.8 156.4L110.5 155C112 155.5 113.1 155.8 114.1 155.8C115.2 155.8 116.1 155.4 117.5 154.6C118.6 153.9 119.9 153.2 121.1 152.4C123 151.4 124.1 150.3 125 148.6C126.7 145.5 128 140.9 128 137.8ZM122.1 147.4C120.7 151 118.8 152.7 116.5 152.7C115.5 152.7 114.4 152.4 113 151.7L115.8 140.5C118.8 138.2 120.7 137.3 121.9 137.3C123 137.3 123.7 138.3 123.7 139.9C123.7 142 123 145.2 122.1 147.4ZM152 150.2 152.2 148.6C151.6 149 151 149.4 150.8 149.5C147.9 151.5 146.4 152.4 145.9 152.4C145.5 152.4 145.2 151.8 145.2 151C145.2 149.2 149.6 130.1 150.7 126.8C151.9 123.6 153 122.4 154.9 122.4C155.6 122.4 156.2 122.5 157.4 122.8L159.2 119.9C158.4 119.7 158 119.7 157.5 119.7C156.3 119.7 155.6 119.9 154.4 120.6C153 121.3 151.2 122.7 149.8 124.1C147.2 126.5 147 126.9 145.6 132.4L145.2 134.1C144.3 133.8 143.5 133.7 143 133.7C141.4 133.7 136.8 136.6 134.7 138.9C132.9 141 130.5 148.5 130.5 152.1C130.5 154.1 131.6 156.2 132.6 156.2C133.6 156.2 135.9 154.8 141.4 150.7C141.2 152.1 141 153.6 141 154.5C141 155.6 141.4 156.2 142.2 156.2C143 156.2 147.6 153.4 152 150.2ZM141.9 148.8C137.4 151.9 136.2 152.6 135.5 152.6C134.7 152.6 134.4 151.8 134.4 150.3C134.4 148.6 134.7 146.5 135.3 144.2C136.8 138.9 138.9 136.2 141.6 136.2C142.6 136.2 143.2 136.6 144.4 137.7ZM176.4 149.7 176.2 149.2C175.2 149.9 171.6 152.3 170.8 152.3C170.1 152.3 170 151.4 170 150.6C170 147.8 172.7 137.3 174 133.7C173.3 134.1 170.2 135.6 169.6 135.9L166.9 147.7C166.8 148.1 165.7 149 165.6 149.4C164.7 149.9 161.1 152.4 160.2 152.4C159.3 152.4 159.1 151.2 159.1 150.5C159.1 148.3 160.7 142.5 161.6 139.1C161.9 137.7 162.6 135.2 162.6 134.6C162.6 134.1 162.4 133.8 161.9 133.8C160.9 133.8 155.2 137.4 153.6 138.2L153.5 139.7C154.6 139.1 156.3 138.1 157.2 138.1C157.8 138.1 157.9 138.7 157.9 139.1C157.9 142.1 155.1 149.5 155.1 153.6C155.1 154.8 155.4 156.2 156.9 156.2C158.2 156.2 165.4 151.3 166.3 150.6C166.2 151.7 165.8 154.1 165.8 155.1C165.8 155.7 166.2 156.2 166.9 156.2C168.2 156.2 173.7 152.4 175.7 150.9C176 150.7 176.3 149.8 176.4 149.7ZM189.8 149.8V148.7C189.1 149.1 188.6 149.4 188.4 149.5C184.6 151.9 184.2 152.1 183.4 152.1C182.5 152.1 182.5 150.8 182.5 149.8C182.5 148.8 184.9 138.6 186.8 131.1C188.9 123.3 189.4 122.4 191.7 122.4C192.4 122.4 192.9 122.4 194.3 122.7L196.5 119.9C195.4 119.7 194.9 119.6 194.2 119.6C192.1 119.6 190.4 120.5 187.8 122.7C185.5 124.8 184.9 125.6 184.2 127.5C183.8 128.8 182.6 133.1 182.1 135.4L178.3 152C178.2 152.3 178.2 152.6 178.2 153C178.2 154.6 178.8 156.2 180.4 156.2C180.9 156.2 183.2 154.6 189.8 149.8ZM202.5 149.8V148.7C201.8 149.1 201.3 149.4 201.1 149.5C197.3 151.9 196.9 152.1 196.1 152.1C195.2 152.1 195.2 150.8 195.2 149.8C195.2 148.8 197.6 138.6 199.5 131.1C201.6 123.3 202.1 122.4 204.4 122.4C205.1 122.4 205.6 122.4 207 122.7L209.3 119.9C208.1 119.7 207.6 119.6 206.9 119.6C204.8 119.6 203.1 120.5 200.5 122.7C198.2 124.8 197.6 125.6 196.9 127.5C196.5 128.8 195.3 133.1 194.8 135.4L191 152C190.9 152.3 190.9 152.6 190.9 153C190.9 154.6 191.5 156.2 193.1 156.2C193.6 156.2 195.9 154.6 202.5 149.8ZM225 150.3V148.7C224 149.4 220.5 151.8 219.6 151.8C219.1 151.8 219 151.2 219 150.7C219 148.7 221.4 139 222 136.4C222.2 136.1 223.3 134.8 223.5 134.5C221.7 134.1 219.4 133.7 217.3 133.7C213.8 133.7 213.4 134.1 210.9 135.8C209.5 136.8 208.2 137.4 207.2 139C204.5 143.1 203.5 148.5 203.5 151.8C203.5 153.4 204 156.2 205.8 156.2C207.8 156.2 212.5 152.3 215.3 150.4L214.9 152.7C214.6 154.5 214.3 156.2 215.6 156.2C216.9 156.2 223.4 151.4 225 150.3ZM215.6 148.3C214 149.5 210.5 152.3 209.1 152.3C207.8 152.3 207.5 150.9 207.5 149.6C207.5 146.2 208.6 142.4 209.9 139.7C210.8 137.8 211.7 136.3 214.1 136.3C215.4 136.3 217 136.7 218.4 136.9ZM247.6 150.3 248 148.7C243.5 151.4 242.8 151.7 242.1 151.7C241.6 151.7 241.3 151.2 241.3 150.4C241.3 149.3 241.6 147.8 242.5 144.3C244.2 138.1 245 134.9 245 134.6C245 134.1 244.6 133.7 243.9 133.7C242.8 133.7 239.2 135.8 232.5 140L234.3 132.9C235.6 127.8 236.1 126.1 236.8 124.8C237.6 123.3 238.7 122.6 240.1 122.6C240.8 122.6 241.2 122.7 243.3 123.1L245.6 119.9C244.6 119.7 244.2 119.6 243.4 119.6C240.5 119.6 238.9 120.4 235.1 123.8C232.3 126.2 231.9 127.1 230.3 134.1L225.2 156L228.9 154.4L232.1 142.1C232.6 141.7 233.2 141.4 233.3 141.3C237 139 239.2 137.8 239.8 137.8C240.2 137.8 240.4 138.2 240.4 138.7C240.4 139.3 240.2 140.3 239.5 143.2C237.8 149.5 237.2 152.6 237.2 154C237.2 154.6 237.4 155.3 238 156.3C240.9 154.8 244.7 152.4 247.6 150.3Z"/></g>
     </svg>
-    <p id="msg" aria-live="polite">دوس على اي نجمة</p>
+    <p id="msg" aria-live="polite">Tap any star ✨</p>
     <div id="final" hidden>
-      <h2>من بين كل النجوم<br>اخترتك انت يا عبدالله ❤️</h2>
-      <p>سنة 2027 لينا سوا؟</p>
+      <h2>Out of every star<br>I chose you,<br>Abdullah 💗</h2>
+      <p>So... is 2027 ours? 🥹💞</p>
       <div class="answers">
-        <button type="button">اكيد</button>
-        <button type="button">طبعا</button>
+        <button type="button">Yesss 🫶</button>
+        <button type="button">Ofc 💗</button>
       </div>
     </div>
   </section>
 </main>
+<button id="muteBtn" type="button" aria-label="Toggle music" title="Toggle music">🔇</button>
 <footer dir="ltr">© 2026 @earthtokennzy</footer>
 <script>
+let ctx, bus;
+const muteBtn = document.getElementById('muteBtn');
+const midi = n => 440 * 2 ** ((n - 69) / 12);
+const CHORDS = [[45,57,60,64],[43,55,59,62],[41,53,57,60],[40,52,56,59]];
+const LEAD = [[76,0,72,74,76,0,0,0],[74,0,71,72,74,0,0,0],[72,0,69,71,72,0,74,72],[71,0,68,0,71,72,71,68]];
+
+function note(n, t, len, vol, type = 'triangle') {
+  const o = ctx.createOscillator(), g = ctx.createGain();
+  o.type = type;
+  o.frequency.value = midi(n);
+  g.gain.setValueAtTime(0, t);
+  g.gain.linearRampToValueAtTime(vol, t + .015);
+  g.gain.exponentialRampToValueAtTime(.001, t + len);
+  o.connect(g).connect(bus);
+  o.start(t);
+  o.stop(t + len);
+}
+
+function startMusic() {
+  if (ctx) return;
+  const AC = window.AudioContext || window.webkitAudioContext;
+  if (!AC) return;
+  ctx = new AC();
+  ctx.resume();
+  bus = ctx.createBiquadFilter();
+  bus.type = 'lowpass';
+  bus.frequency.value = 2200;
+  const out = ctx.createGain(), echo = ctx.createDelay(), back = ctx.createGain();
+  out.gain.setValueAtTime(0, ctx.currentTime);
+  out.gain.linearRampToValueAtTime(.45, ctx.currentTime + 2);
+  echo.delayTime.value = .36;
+  back.gain.value = .28;
+  bus.connect(out).connect(ctx.destination);
+  bus.connect(echo).connect(back).connect(echo);
+  back.connect(out);
+
+  let step = 0, next = ctx.currentTime + .1;
+  setInterval(() => {
+    next = Math.max(next, ctx.currentTime);
+    while (next < ctx.currentTime + 1.2) {
+      const bar = Math.floor(step / 8) % 4, i = step % 8, chord = CHORDS[bar];
+      note(chord[[0,1,2,3,0,2,3,2][i]], next, 1.3, .16);
+      if (i === 0 || i === 3) note(chord[0] - 12, next, .6, .2, 'sine');
+      if (step >= 32 && LEAD[bar][i]) note(LEAD[bar][i], next, 1, .13, 'sine');
+      step++;
+      next += .36;
+    }
+  }, 200);
+  muteBtn.textContent = '🔊';
+}
+
+muteBtn.addEventListener('click', () => {
+  if (!ctx) return startMusic();
+  const playing = ctx.state === 'running';
+  playing ? ctx.suspend() : ctx.resume();
+  muteBtn.textContent = playing ? '🔇' : '🔊';
+});
+
 const PASSWORD = '2027';
 const MESSAGES = [
-  'اول مرة اتكلمنا مكنتش اعرف انك هتبقى يومي كله',
-  'ضحكتك بتصلح اي يوم وحش',
-  'بحب انك فاكر تفاصيلي الصغيرة',
-  'حتى سكوتنا سوا حلو',
-  'انت اول حد عايزة احكيله',
-  'معاك بحس اني في بيتي',
-  'خناقاتنا بتخلص واحنا لا',
-  'لسه بفرح لما اسمك يظهر على موبايلي',
-  'عايزة اعمل معاك ذكريات اكتر',
-  'ولو الزمن رجع هختارك تاني'
+  "The first time we talked, I had no idea you'd become my whole day 🥹🫶",
+  "Your laugh fixes even the worst days 😭💗",
+  "I love how you remember my tiniest details 🥺💌",
+  "Even our silence together feels so good 🌙🤍",
+  "You're the first person I wanna tell everything 🫶💬",
+  "With you, I feel like I'm home 🏡❤️‍🔥",
+  "Our fights end, but we never do 🫂💘",
+  "I still smile when your name pops up on my phone 📱💞",
+  "I wanna make so many more memories with you 📸💓",
+  "And if time rewound, I'd choose you all over again 🔁💗"
 ];
 const POINTS = [[160,84],[200,50],[255,57],[280,110],[232,183],[160,250],[88,183],[40,110],[65,57],[120,50]];
 
@@ -127,15 +187,16 @@ $('form').addEventListener('submit', e => {
     $('lock').hidden = true;
     $('sky').hidden = false;
     scrollTo(0, 0);
+    startMusic();
     return;
   }
-  $('error').textContent = 'الباسورد غلط جرب تاني';
+  $('error').textContent = 'Wrong password, try again 🥲';
   input.classList.remove('shake');
   void input.offsetWidth;
   input.classList.add('shake');
 });
 
-const counter = () => $('count').textContent = `${lit} من ${POINTS.length}`;
+const counter = () => $('count').textContent = `${lit} of ${POINTS.length}`;
 const starPath = ([x, y]) => 'M' + Array.from({length: 10}, (_, i) => {
   const r = i % 2 ? 5.5 : 14, a = i * Math.PI / 5 - Math.PI / 2;
   return `${(x + r * Math.cos(a)).toFixed(1)},${(y + r * Math.sin(a)).toFixed(1)}`;
@@ -150,7 +211,7 @@ POINTS.forEach((p, i) => {
   g.setAttribute('class', 'star');
   g.setAttribute('role', 'button');
   g.setAttribute('tabindex', '0');
-  g.setAttribute('aria-label', `نجمة ${i + 1}`);
+  g.setAttribute('aria-label', `star ${i + 1}`);
   g.innerHTML = `<circle cx="${p[0]}" cy="${p[1]}" r="19" fill="transparent"/><path d="${starPath(p)}"/>`;
   const light = () => {
     if (g.classList.contains('lit')) return;
@@ -176,7 +237,7 @@ function finish() {
 }
 
 document.querySelector('.answers').addEventListener('click', e => {
-  if (e.target.tagName === 'BUTTON') { $('final').innerHTML = '<h2>كل سنة وانت طيب<br>واحنا سوا يا عبدالله ❤️</h2>'; rain(); }
+  if (e.target.tagName === 'BUTTON') { $('final').innerHTML = '<h2>Happy New Year<br>Abdullah 🥂<br>here\'s to many more<br>together ❤️‍🔥</h2>'; rain(); }
 });
 
 function sprinkle(cls, text, n, style) {
@@ -190,7 +251,8 @@ function sprinkle(cls, text, n, style) {
   }
 }
 sprinkle('dust', '', 60, s => { s.style.top = Math.random() * 100 + 'vh'; s.style.animationDelay = Math.random() * 3 + 's'; });
-const heart = s => s.textContent = Math.random() < .6 ? '❤️' : '🤍';
+const LOVE = ['❤️', '💗', '💞', '💘', '🫶', '❤️‍🔥', '🤍'];
+const heart = s => s.textContent = LOVE[Math.random() * LOVE.length | 0];
 setInterval(() => { if (!document.hidden) sprinkle('love', '', 1, s => { heart(s); s.style.opacity = .35; s.style.fontSize = '13px'; s.style.animationDuration = '9s'; }); }, 900);
 const rain = () => sprinkle('love', '', 36, s => { heart(s); s.style.animationDelay = Math.random() * 2 + 's'; s.style.fontSize = 14 + Math.random() * 18 + 'px'; });
 </script>
